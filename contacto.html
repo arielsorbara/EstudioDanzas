@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bienvenidos al Spa Zahara, donde te cuidamos con amor y dedicación ">
+   <meta name="keywords" content="spa,belleza,cuidado,piel,relajación,relax">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+   <link rel="stylesheet" href="css/barranav.css">
+     <style>
+        /* Estilos CSS para dar formato al enlace y la imagen */
+        .enlace-instagram img {
+            width: 50px;       /* Ajusta el tamaño del logo (ancho) */
+            height: auto;      /* Mantiene la proporción original de la imagen */
+            border: none;      /* Elimina el borde azul que a veces añaden los navegadores a los enlaces */
+            cursor: pointer;   /* Cambia el cursor a una mano cuando pasas por encima */
+            transition: transform 0.2s; /* Pequeña animación al pasar el ratón */
+        }
+
+        .enlace-instagram img:hover {
+            transform: scale(1.1); /* Agranda un poco la imagen al pasar el ratón */
+        }
+
+        .contenedor-boton {
+            margin: 20px; /* Un poco de espacio alrededor del botón */
+        }
+    </style>
+
+     <title>Estudio A Figueroa</title>
+</head>
+<body >
+    <header>
+             <nav id="navbar">
+            <div class="container">
+                <h1><a href="index.html"><img src="img/logodanzas.png" alt="SPA Tío Mario" class="logo-img"> Estudio de Danzas Aldana Figueroa</a></h1>
+                <ul class="logo"><a href=""></a>
+                  <li><a class="current" href="index.html">Inicio</a></li>
+                  <li><a href="empresa.html">Empresa</a></li>
+                  <li><a href="contacto.html">Contacto</a></li>
+
+                </ul>
+
+            </div>
+
+        </nav>
+      
+
+
+
+    </header>
+    <!--contacto-->
+    <main>
+  <section id="contact-form">
+    <div class="container">
+      <h2><span class="text-primary">Contactanos</span></h2>
+      <p>Te invitamos a completar el siguiente formulario, para contactarte con nosotros vía <span class="text-primary">WhatsApp <i class="fa-brands fa-whatsapp"></i></span></p>
+      <form>
+        <div class="form-group">
+          <label for="nombre">Nombre:</label>
+          <input type="text" name="nombre" id="nombre" placeholder="Ingresá tu nombre" required>
+        </div>
+        <label for="clase">¿Qué clase te interesa?</label>
+<select name="clase" id="clase" required>
+  <option value="">Elegí una...</option>
+  <option value="ballet">Ballet / Danza Clásica</option>
+  <option value="jazz">Jazz</option>
+  <option value="contemporaneo">Contemporáneo</option>
+  <option value="reggaeton">Reggaetón</option>
+  <option value="tango">Tango</option>
+  <option value="danzas-arabes">Danzas Árabes</option>
+  <option value="folklore">Folklore Argentino</option>
+  <option value="salsa-bachata">Salsa y Bachata</option>
+  <option value="hip-hop">Hip Hop / Street Dance</option>
+  <option value="danza-aerea">Danza Aérea / Tela</option>
+  <option value="flamenco">Flamenco</option>
+  <option value="otra">Otra / Todavía no sé</option>
+</select>
+        <div class="form-group">
+          <label for="email">Email:</label>
+          <input type="email" name="email" id="email" placeholder="Ingresá tu dirección de correo electrónico" required>
+        </div>
+        <div class="form-group">
+          <label for="mensaje">Tu Mensaje:</label>
+          <textarea name="mensaje" id="mensaje" cols="30" rows="10" placeholder="Dejanos tu mensaje aquí" required></textarea>
+        </div>
+        <button class="btn">Enviar <i class="fa-brands fa-whatsapp"></i></button>
+      </form>
+    </div>
+  </section>
+  <script>
+        document.querySelector("form").addEventListener("submit", function(e){
+            e.preventDefault(); // Evita que se envíe por procesar.php
+
+            // Número de WhatsApp del negocio (con código de país sin +)
+            let numero = "5491150108034";
+
+            // Obtener datos
+            let nombre = document.getElementById("nombre").value;
+            let email = document.getElementById("email").value;
+            let mensaje = document.getElementById("mensaje").value;
+
+            // Crear texto del mensaje
+            let texto = `Hola!%20Me%20contacto%20desde%20la%20web.%0A%0A` +
+                        `Nombre:%20${encodeURIComponent(nombre)}%0A` +
+                        `Email:%20${encodeURIComponent(email)}%0A` +
+                        `Mensaje:%20${encodeURIComponent(mensaje)}`;
+
+            // Enviar a WhatsApp
+            let url = `https://wa.me/${numero}?text=${texto}`;
+            window.open(url, "_blank");
+
+            // Crear mensaje automático en la página
+            const respuesta = document.createElement("p");
+            respuesta.textContent = "¡Gracias por tu consulta! Te responderemos a la brevedad.";
+            respuesta.style.marginTop = "20px";
+            respuesta.style.fontSize = "18px";
+            respuesta.style.color = "green";
+            respuesta.style.fontWeight = "bold";
+            respuesta.style.textAlign = "center";   // <<< CENTRADO
+            respuesta.style.width = "100%";         // <<< OCUPA TODO EL ANCHO
+
+            // Insertarlo debajo del formulario
+            document.querySelector("#contact-form .container").appendChild(respuesta);
+        });
+        </script>
+</main>
+<section id="contact-info">
+  <div class="box bg-primary"; style="background-image: url(../img/mps.jpg);">
+    <i class="fa-solid fa-house-chimney-user fa-3x"></i>
+    
+    <h3>Ubicación</h3>
+    <p>Bme. Mitre 970 - 2do. Piso - CABA - Argentina</p>
+  </div>
+
+  <div class="box bg-primary"; style="background-image: url(../img/tel.jpg);">
+    <i class="fa-solid fa-phone fa-3x"></i>
+    <h3>Teléfono</h3>
+    <p>(54) 11-3434-3434</p>
+  </div>
+
+  <div class="box bg-primary"; style="background-image: url(../img/mail.jpg);">
+    <i class="fa-solid fa-envelope fa-3x"></i>
+    <h3>Email</h3>
+    <p>spazh@gmail.com</p>
+  </div>
+</section>
+
+</div>
+
+</section>
+
+    <footer id="main-footer">
+    <p>SPA Tío Mario & copy:2025 todos los derechos reservados</p>
+    <div class="contenedor-boton">
+        <p>¡Haz clic en el logo para visitar mi perfil!</p>
+
+        <!-- El código que necesitas -->
+        <a href="https://www.instagram.com/ferelweb" target="_blank" class="enlace-instagram">
+            <img src="../img/logo.png" alt="Logo de Instagram">
+        </a>
+        <!-- Fin del código que necesitas -->
+
+    </div>
+
+</footer>
+
+</body>
+</html>

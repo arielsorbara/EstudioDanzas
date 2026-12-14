@@ -1,0 +1,531 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*estilos que se aplican a todo*/
+body{
+    font-family: 'Courier New', Courier, monospace;
+    line-height: 1.7rem;
+}
+
+header{background-color:#bf087f}
+
+h1 i {
+    font-size: 1.5em;
+    color: white;
+}
+
+h2{padding: 10px 0;
+color: rgb(241, 112, 173);
+}
+
+h3, p {
+    padding: 10px 0;
+}
+
+a{
+    color: #f5f3f3;
+    text-decoration: none;
+}
+
+.text-primary{
+    color: #f8f8f6;
+    font-weight: bold;
+}
+
+.text-primary2{
+    color: #f7faf8;
+    font-weight: bold;
+    -webkit-text-stroke: 1px rgb(14, 54, 16);
+}
+
+.lead{
+    font-size: 1.3rem;
+}
+
+/*-----MENÚ DE NAVEGACIÓN CON FLEXBOX-------*/
+#navbar {
+background-color: #e610cd;
+color: white;
+padding: 10px 0;
+}
+#navbar .container {
+display: flex;
+justify-content: space-between;
+align-items: center;
+max-width: 1200px;
+margin: 0 auto;
+padding: 0 20px;
+}
+.logo {
+padding: 20px;
+}
+.logo a {
+color: aquamarine;
+text-decoration: none;
+font-size: 1.7rem;
+font-weight: bold;
+}
+#navbar ul {
+list-style: none;
+display: flex;
+gap: 20px;
+}
+#navbar ul li a {
+color: white;
+text-decoration: none;
+font-size: 1.2rem;
+padding: 10px;
+transition: background-color 0.3s;
+}
+#navbar ul li a:hover,
+#navbar ul li a.current {
+background-color: #d30888;
+color: #fff;
+border-radius: 4px;
+}
+
+/* Responsive - barra de navegacion */
+@media (max-width:768px)
+{
+    #navbar .container{
+        flex-direction:column;
+        align-items: center;
+        gap: 10px;
+        text-align: center;
+    }
+    #navbar ul{
+        flex-direction: column;
+        width: 100%;
+        gap: 10px;
+    }
+    #navbar ul li a {
+        padding: 10px;
+        width: 100%;
+        display: block;
+    }
+}
+
+.container{
+    margin: auto;
+    max-width: 1100px;
+    overflow: auto;
+    padding: 0 20px;
+}
+
+#showcase{
+    position: relative;
+    min-height: 500px;
+    height: 600px;
+    background-color: #333;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#showcase .showcase-content{
+    position: relative;
+    z-index: 3;
+    color: white;
+    text-align: center;
+    padding-top: 150px;
+    padding-left: 15px;
+    padding-right: 15px;
+    width: 100%;
+    max-width: 100%;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+/* CORREGIDO: INSCRIPCIÓN compacta y grande */
+#showcase .showcase-content h2{
+    font-family: 'Anton', sans-serif;
+    font-size: clamp(2.6rem, 11vw, 4.5rem);
+    line-height: 1;
+    letter-spacing: 0px;
+    word-break: break-word;
+    overflow-wrap: break-word;
+    text-align: center;
+    width: 100%;
+    max-width: 100%;
+    color: white;
+}
+
+/* 2027 EN ROSA FUERTE */
+#showcase .showcase-content .anio-2027{
+    font-family: 'Anton', sans-serif;
+    color: #FF1493 !important;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.8) !important;
+}
+
+#showcase .showcase-content p{
+    padding-top: 10px;
+    padding-bottom: 20px;
+    letter-spacing: 1px;
+    line-height: 1.5;
+}
+
+/* VIDEO DE FONDO */
+#showcase .showcase-video{
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+.btn{
+    display: inline-block;
+    font-size: 1.2rem;
+    color: #fff;
+    background: #d30888;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    text-decoration: none;
+}
+.btn:hover{
+    background-color: #bf087f;
+    color: #fff;
+}
+
+/* ------HOME ---------*/
+#home-info{
+display: flex;
+justify-content: space-between;
+gap: 5px;
+}
+@media (max-width:768px){
+#home-info{
+flex-direction: column;
+}
+}
+#home-info .info-img{
+flex: 1;
+background: url(../img/7.jpg);
+background-repeat: no-repeat;
+background-position: center;
+background-size: cover;
+box-shadow: 5px 5px 10px #888;
+margin: 20px;
+}
+#home-info .info-content{
+flex: 1;
+text-align: center;
+padding: 50px 30px;
+color: #fff;
+font-weight: 700;
+}
+
+i:hover{
+    transform: scale(1.2);
+    color: #b6c75c;
+}
+
+#home-info .btn{
+    margin-top: 20px;
+}
+
+#features{
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  background: #84af97;
+}
+@media (max-width:768px){
+  #features{
+    flex-direction: column;
+  }
+}
+
+.box {
+flex: 1;
+text-align: center;
+padding: 20px;
+border-radius: 10px;
+box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.bg-gray {background-color: #b6c75c;color: #ffffff;
+background-image: url(../img/hidratacion.jpg);
+background-repeat: no-repeat;
+background-position: center;
+background-size: cover;
+text-shadow: 2px 2px 4px rgba(0, 0, 0, 1.0);
+}
+.bg-ligth  {background-color: #b6c75c;color: #ffffff;
+background-image: url(../img/maquillaje.jpg);
+background-repeat: no-repeat;
+background-position: center;
+background-size: cover;
+text-shadow: 2px 2px 4px rgba(0, 0, 0, 1.0);
+}
+.bg-primary {background-color: #fb1788;color: #ffffff;
+background-image: url(../img/rejuvenecimiento.jpg);
+background-repeat: no-repeat;
+background-position: center;
+background-size: cover;
+text-shadow: 2px 2px 4px rgba(0, 0, 0, 1.0);
+}
+
+.fa-3x {
+font-size: 3em;
+margin-bottom: 10px;
+}
+
+h3 {
+font-size: 1.5em;
+margin-bottom: 10px;
+}
+
+p {
+font-size: 1em;
+line-height: 1.5;
+}
+
+#main-footer{
+background-color: #333;
+color: wheat;
+text-align: center;
+padding: 20px;
+}
+
+/* -ESTILOS PARA EMPRESA- */
+/*-- Sección ABOUT-INFO--*/
+
+#about-info{
+display: flex;
+justify-content: space-between;
+gap: 5px;
+background-color:rgb(165, 207, 136);
+background-image: url(../img/patternbuda.jpg);
+}
+@media (max-width:768px){
+#about-info{
+flex-direction: column;
+}
+}
+#about-info .info-right{
+flex: 1;
+background: url(../img/imagen1.jpg);
+background-repeat: no-repeat;
+background-position: center;
+background-size: cover;
+box-shadow: 5px 5px 10px #888;
+margin: 20px;
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+}
+
+.capa-superposicion {
+  position: absolute;
+  top: 0; bottom: 0; left: 0; right: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  visibility: hidden;
+  opacity: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.5s ease;
+}
+.info-right:hover .capa-superposicion {
+  visibility: visible;
+  opacity: 1;
+}
+.texto-superpuesto {
+  font-size: 2em;
+  text-align: center;
+}
+
+#about-info .info-left{
+flex: 1;
+height: 100%;
+text-align: center;
+padding: 50px 30px;
+overflow: hidden;
+text-shadow:
+    0 0 5px #fff,
+    0 0 10px #fff,
+    0 0 20px #fff,
+    0 0 30px #0dbe75,
+    0 0 40px #0dbe75,
+    0 0 50px #0dbe75,
+    0 0 60px #0dbe75,
+    0 0 70px #0dbe75;
+}
+
+#testimonials {
+    background: url(../img/imagen1.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding: 30px 0;
+    border-top: #333 solid 5px;
+}
+#testimonials .container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 30px;
+}
+.testimonial {
+    flex: 1;
+    text-align: center;
+    padding: 30px;
+    opacity: 0.9;
+    border-radius: 20px;
+    overflow: hidden;
+}
+.testimonial img {
+    width: 120px;
+    border-radius: 50%;
+    opacity: 0.8;
+}
+.testimonial img:hover {
+    transform: scale(1.2);
+    opacity: 1;
+}
+
+#contact-form{
+    background-image: url(../img/pattern.jpg);
+}
+#contact-form .container {
+    max-width: 600px;
+    padding: 20px;
+    margin: 30px auto;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.50);
+    background-image: url(../img/pattern2.png);
+}
+#contact-form h2 {
+    text-align: center;
+    font-size: 2rem;
+    font-style: italic;
+}
+#contact-form p {
+    font-size: 1.1rem;
+    text-align: center;
+    font-style: italic;
+    color: rgb(252, 247, 247);
+}
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.form-group input,
+.form-group textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 100%;
+}
+form.btn{
+    align-self: center;
+}
+
+#contact-info{
+  display: flex;
+  justify-content: space-between;
+  gap: 5px;
+  background: #333;
+}
+@media (max-width:768px){
+  #contact-info{
+    flex-direction: column;
+  }
+}
+
+.textocontador{
+    font-size: 25px;
+    color: #b5c759;
+    text-align: center;
+}
+
+/* SOLO LOGO + TITULO CENTRADO - UNICA DEFINICION */
+#navbar h1 a{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  text-align: center;
+  line-height: 1.1;
+}
+
+#navbar .logo-img{
+  width: 65px;
+  height: 65px;
+  object-fit: cover;
+  border-radius: 50%;
+  vertical-align: middle;
+  flex-shrink: 0;
+  margin-right: 0;
+}
+
+@media (max-width:768px){
+  #navbar h1 a{
+    font-size: 1.1rem;
+  }
+}
+
+/* --- AGREGADO PARA EL FORMULARIO CON BASE DE DATOS --- */
+
+.form-group label {
+    font-weight: bold;
+    color: #333;
+    font-size: 1rem;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    padding: 12px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 100%;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 1rem;
+    background-color: #fff;
+    box-sizing: border-box;
+}
+
+.form-group select {
+    cursor: pointer;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='M2 4l4 4 4-4' fill='none' stroke='%23d30888' stroke-width='2'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #d30888;
+    box-shadow: 0 0 0 2px rgba(211, 8, 136, 0.2);
+}
+
+#contact-form .container {
+    background-color: #fff;
+}
+
+/* Botón de enviar centrado */
+#form-contacto .btn {
+    align-self: center;
+    width: 100%;
+    max-width: 300px;
+    cursor: pointer;
+}
