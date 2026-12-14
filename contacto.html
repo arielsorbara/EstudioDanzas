@@ -1,168 +1,222 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Bienvenidos al Spa Zahara, donde te cuidamos con amor y dedicación ">
-   <meta name="keywords" content="spa,belleza,cuidado,piel,relajación,relax">
-   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-   <link rel="stylesheet" href="css/barranav.css">
-     <style>
-        /* Estilos CSS para dar formato al enlace y la imagen */
-        .enlace-instagram img {
-            width: 50px;       /* Ajusta el tamaño del logo (ancho) */
-            height: auto;      /* Mantiene la proporción original de la imagen */
-            border: none;      /* Elimina el borde azul que a veces añaden los navegadores a los enlaces */
-            cursor: pointer;   /* Cambia el cursor a una mano cuando pasas por encima */
-            transition: transform 0.2s; /* Pequeña animación al pasar el ratón */
-        }
-
-        .enlace-instagram img:hover {
-            transform: scale(1.1); /* Agranda un poco la imagen al pasar el ratón */
-        }
-
-        .contenedor-boton {
-            margin: 20px; /* Un poco de espacio alrededor del botón */
-        }
-    </style>
-
-     <title>Estudio A Figueroa</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Estudio de Danzas Aldana Figueroa - Inscripción 2027">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+<link rel="stylesheet" href="css/barranav.css">
+<title>Contacto - Estudio Aldana Figueroa</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#e610cd">
 </head>
-<body >
-    <header>
-             <nav id="navbar">
-            <div class="container">
-                <h1><a href="index.html"><img src="img/logodanzas.png" alt="SPA Tío Mario" class="logo-img"> Estudio de Danzas Aldana Figueroa</a></h1>
-                <ul class="logo"><a href=""></a>
-                  <li><a class="current" href="index.html">Inicio</a></li>
-                  <li><a href="empresa.html">Empresa</a></li>
-                  <li><a href="contacto.html">Contacto</a></li>
+<body>
+<header>
+<nav id="navbar">
+<div class="container">
+<h1><a href="index.html"><img src="img/logodanzas.png" alt="Estudio Aldana Figueroa" class="logo-img"> Estudio de Danzas Aldana Figueroa</a></h1>
+<ul class="logo">
+<li><a href="index.html">Inicio</a></li>
+<li><a href="empresa.html">Empresa</a></li>
+<li><a class="current" href="contacto.html">Contacto</a></li>
+</ul>
+</div>
+</nav>
+</header>
 
-                </ul>
+<main>
+<section id="contact-form">
+<div class="container">
+<h2><span class="text-primary">Inscripción 2027</span></h2>
+<p>Completá y te contactamos por WhatsApp para la entrevista.</p>
 
-            </div>
-
-        </nav>
-      
-
-
-
-    </header>
-    <!--contacto-->
-    <main>
-  <section id="contact-form">
-    <div class="container">
-      <h2><span class="text-primary">Contactanos</span></h2>
-      <p>Te invitamos a completar el siguiente formulario, para contactarte con nosotros vía <span class="text-primary">WhatsApp <i class="fa-brands fa-whatsapp"></i></span></p>
-      <form>
-        <div class="form-group">
-          <label for="nombre">Nombre:</label>
-          <input type="text" name="nombre" id="nombre" placeholder="Ingresá tu nombre" required>
-        </div>
-        <label for="clase">¿Qué clase te interesa?</label>
-<select name="clase" id="clase" required>
-  <option value="">Elegí una...</option>
-  <option value="ballet">Ballet / Danza Clásica</option>
-  <option value="jazz">Jazz</option>
-  <option value="contemporaneo">Contemporáneo</option>
-  <option value="reggaeton">Reggaetón</option>
-  <option value="tango">Tango</option>
-  <option value="danzas-arabes">Danzas Árabes</option>
-  <option value="folklore">Folklore Argentino</option>
-  <option value="salsa-bachata">Salsa y Bachata</option>
-  <option value="hip-hop">Hip Hop / Street Dance</option>
-  <option value="danza-aerea">Danza Aérea / Tela</option>
-  <option value="flamenco">Flamenco</option>
-  <option value="otra">Otra / Todavía no sé</option>
+<form id="form-inscripcion">
+<div class="form-group">
+<label>¿Quién se va a inscribir? *</label>
+<select id="tipo" required>
+<option value="">Elegí una...</option>
+<option value="adulto">Soy yo, soy mayor de edad, yo pago y yo curso</option>
+<option value="menor">Es mi hijo/a menor, yo pago y él/ella cursa</option>
 </select>
-        <div class="form-group">
-          <label for="email">Email:</label>
-          <input type="email" name="email" id="email" placeholder="Ingresá tu dirección de correo electrónico" required>
-        </div>
-        <div class="form-group">
-          <label for="mensaje">Tu Mensaje:</label>
-          <textarea name="mensaje" id="mensaje" cols="30" rows="10" placeholder="Dejanos tu mensaje aquí" required></textarea>
-        </div>
-        <button class="btn">Enviar <i class="fa-brands fa-whatsapp"></i></button>
-      </form>
-    </div>
-  </section>
-  <script>
-        document.querySelector("form").addEventListener("submit", function(e){
-            e.preventDefault(); // Evita que se envíe por procesar.php
-
-            // Número de WhatsApp del negocio (con código de país sin +)
-            let numero = "5491150108034";
-
-            // Obtener datos
-            let nombre = document.getElementById("nombre").value;
-            let email = document.getElementById("email").value;
-            let mensaje = document.getElementById("mensaje").value;
-
-            // Crear texto del mensaje
-            let texto = `Hola!%20Me%20contacto%20desde%20la%20web.%0A%0A` +
-                        `Nombre:%20${encodeURIComponent(nombre)}%0A` +
-                        `Email:%20${encodeURIComponent(email)}%0A` +
-                        `Mensaje:%20${encodeURIComponent(mensaje)}`;
-
-            // Enviar a WhatsApp
-            let url = `https://wa.me/${numero}?text=${texto}`;
-            window.open(url, "_blank");
-
-            // Crear mensaje automático en la página
-            const respuesta = document.createElement("p");
-            respuesta.textContent = "¡Gracias por tu consulta! Te responderemos a la brevedad.";
-            respuesta.style.marginTop = "20px";
-            respuesta.style.fontSize = "18px";
-            respuesta.style.color = "green";
-            respuesta.style.fontWeight = "bold";
-            respuesta.style.textAlign = "center";   // <<< CENTRADO
-            respuesta.style.width = "100%";         // <<< OCUPA TODO EL ANCHO
-
-            // Insertarlo debajo del formulario
-            document.querySelector("#contact-form .container").appendChild(respuesta);
-        });
-        </script>
-</main>
-<section id="contact-info">
-  <div class="box bg-primary"; style="background-image: url(../img/mps.jpg);">
-    <i class="fa-solid fa-house-chimney-user fa-3x"></i>
-    
-    <h3>Ubicación</h3>
-    <p>Bme. Mitre 970 - 2do. Piso - CABA - Argentina</p>
-  </div>
-
-  <div class="box bg-primary"; style="background-image: url(../img/tel.jpg);">
-    <i class="fa-solid fa-phone fa-3x"></i>
-    <h3>Teléfono</h3>
-    <p>(54) 11-3434-3434</p>
-  </div>
-
-  <div class="box bg-primary"; style="background-image: url(../img/mail.jpg);">
-    <i class="fa-solid fa-envelope fa-3x"></i>
-    <h3>Email</h3>
-    <p>spazh@gmail.com</p>
-  </div>
-</section>
-
 </div>
 
+<div id="bloque-adulto" style="display:none;">
+<div class="form-group">
+<label for="nombre-adulto">Tu nombre y apellido *</label>
+<input type="text" id="nombre-adulto" placeholder="Ej: María González">
+</div>
+<div class="form-group">
+<label for="whatsapp-adulto">Tu WhatsApp *</label>
+<input type="tel" id="whatsapp-adulto" placeholder="Ej: 11 1234-5678">
+</div>
+<div class="form-group">
+<label for="edad-adulto">Tu edad *</label>
+<input type="number" id="edad-adulto" placeholder="Ej: 22" min="18" max="120">
+</div>
+</div>
+
+<div id="bloque-menor" style="display:none;">
+<div class="form-group">
+<label for="nombre-padre">Nombre y apellido del padre / madre / tutor *</label>
+<input type="text" id="nombre-padre" placeholder="Ej: Juan Pérez">
+</div>
+<div class="form-group">
+<label for="whatsapp-padre">WhatsApp del padre / madre *</label>
+<input type="tel" id="whatsapp-padre" placeholder="Ej: 11 1234-5678">
+</div>
+<div class="form-group">
+<label for="parentesco">¿Sos papá, mamá o tutor? *</label>
+<select id="parentesco">
+<option value="">Elegí...</option>
+<option value="Papá">Papá</option>
+<option value="Mamá">Mamá</option>
+<option value="Tutor/a">Tutor/a</option>
+</select>
+</div>
+<p style="font-size:0.9rem;color:#666;">Del hijo/a solo pedimos edad y datos generales, sin nombre, para cuidar al menor.</p>
+<div class="form-group">
+<label for="edad-menor">Edad del hijo/a *</label>
+<input type="number" id="edad-menor" placeholder="Ej: 8" min="2" max="17">
+</div>
+<div class="form-group">
+<label for="sexo-menor">¿Es nena o nene? *</label>
+<select id="sexo-menor">
+<option value="">Elegí...</option>
+<option value="Nena">Nena</option>
+<option value="Nene">Nene</option>
+<option value="Prefiero no decir">Prefiero no decir</option>
+</select>
+</div>
+</div>
+
+<div class="form-group">
+<label for="clase">¿Qué actividad te interesa? *</label>
+<select id="clase" required>
+<option value="">Elegí una...</option>
+<option value="Iniciación a la danza (desde 2 años)">Iniciación a la danza (desde 2 años)</option>
+<option value="Danza y juego (desde 4 años)">Danza y juego (desde 4 años)</option>
+<option value="Jazz infantil y juvenil">Jazz infantil y juvenil</option>
+<option value="Clásica infantil y juvenil">Clásica infantil y juvenil</option>
+<option value="Comedia musical infantil">Comedia musical infantil</option>
+<option value="Danzas árabes y juvenil">Danzas árabes y juvenil</option>
+<option value="Jazz contemporáneo">Jazz contemporáneo</option>
+<option value="Urbano kids (desde 3 años)">Urbano kids (desde 3 años)</option>
+<option value="Urbano infantil - adulto">Urbano infantil - adulto</option>
+<option value="Reggaetón infantil, pre juvenil y juvenil">Reggaetón infantil, pre juvenil y juvenil</option>
+<option value="Femme">Femme</option>
+<option value="Heels">Heels</option>
+<option value="Kpop (principiantes e intermedio)">Kpop (principiantes e intermedio)</option>
+<option value="Bachata">Bachata</option>
+<option value="Tango (principiante / intermedio)">Tango (principiante / intermedio)</option>
+<option value="Funcional">Funcional</option>
+<option value="Árabe">Árabe</option>
+<option value="Urbano">Urbano</option>
+<option value="Teatro">Teatro</option>
+<option value="Acro Bungee">Acro Bungee</option>
+<option value="Yoga">Yoga</option>
+<option value="Ritmos Latinos">Ritmos Latinos</option>
+<option value="Otra / Todavía no sé">Otra / Todavía no sé</option>
+</select>
+</div>
+
+<div class="form-group">
+<label for="turno">¿En qué turno? *</label>
+<select id="turno" required>
+<option value="">Elegí...</option>
+<option value="Mañana">Mañana</option>
+<option value="Tarde">Tarde</option>
+</select>
+</div>
+
+<div class="form-group">
+<label for="sede">¿En qué sede? *</label>
+<select id="sede" required>
+<option value="">Elegí una sede...</option>
+<option value="San Fernando - Hipólito Yrigoyen 1990">Sede San Fernando - Hipólito Yrigoyen 1990</option>
+<option value="Virreyes - Cordero 128">Sede Virreyes - Cordero 128</option>
+</select>
+</div>
+
+<div class="form-group">
+<label for="categoria-edad">Categoría:</label>
+<input type="text" id="categoria-edad" placeholder="Se completa solo" readonly>
+</div>
+
+<button class="btn" type="submit">Enviar por WhatsApp <i class="fa-brands fa-whatsapp"></i></button>
+</form>
+</div>
 </section>
 
-    <footer id="main-footer">
-    <p>SPA Tío Mario & copy:2025 todos los derechos reservados</p>
-    <div class="contenedor-boton">
-        <p>¡Haz clic en el logo para visitar mi perfil!</p>
+<script>
+const tipo = document.getElementById("tipo");
+const bloqueAdulto = document.getElementById("bloque-adulto");
+const bloqueMenor = document.getElementById("bloque-menor");
+const categoriaInput = document.getElementById("categoria-edad");
+function categoriaPorEdad(edad){
+  if(isNaN(edad)) return "";
+  if(edad <= 9) return "Niño/a";
+  if(edad <= 19) return "Adolescente";
+  return "Adulto";
+}
+tipo.addEventListener("change", function(){
+  bloqueAdulto.style.display = this.value === "adulto" ? "block" : "none";
+  bloqueMenor.style.display = this.value === "menor" ? "block" : "none";
+  categoriaInput.value = "";
+});
+document.getElementById("edad-adulto").addEventListener("input", function(){
+  categoriaInput.value = categoriaPorEdad(parseInt(this.value));
+});
+document.getElementById("edad-menor").addEventListener("input", function(){
+  categoriaInput.value = categoriaPorEdad(parseInt(this.value));
+});
+document.getElementById("form-inscripcion").addEventListener("submit", function(e){
+  e.preventDefault();
+  let numero = "5491150108034";
+  let clase = document.getElementById("clase").value;
+  let turno = document.getElementById("turno").value;
+  let sede = document.getElementById("sede").value;
+  let categoria = categoriaInput.value;
+  let texto = "";
+  if(tipo.value === "adulto"){
+    let nombre = document.getElementById("nombre-adulto").value;
+    let wsp = document.getElementById("whatsapp-adulto").value;
+    let edad = document.getElementById("edad-adulto").value;
+    if(!nombre || !wsp || !edad || !clase || !turno || !sede){ alert("Completá todos los datos de adulto"); return; }
+    texto = `Hola! Me contacto desde la web.%0A%0A*INSCRIPCIÓN ADULTA*%0A` +
+      `Nombre: ${encodeURIComponent(nombre)}%0A` +
+      `WhatsApp: ${encodeURIComponent(wsp)}%0A` +
+      `Edad: ${encodeURIComponent(edad)} años (${encodeURIComponent(categoria)})%0A` +
+      `Actividad: ${encodeURIComponent(clase)}%0A` +
+      `Turno: ${encodeURIComponent(turno)}%0A` +
+      `Sede: ${encodeURIComponent(sede)}`;
+  } else if(tipo.value === "menor"){
+    let padre = document.getElementById("nombre-padre").value;
+    let wsp = document.getElementById("whatsapp-padre").value;
+    let parentesco = document.getElementById("parentesco").value;
+    let edad = document.getElementById("edad-menor").value;
+    let sexo = document.getElementById("sexo-menor").value;
+    if(!padre || !wsp || !parentesco || !edad || !sexo || !clase || !turno || !sede){ alert("Completá todos los datos"); return; }
+    texto = `Hola! Me contacto desde la web.%0A%0A*NUEVO INTERESADO MENOR*%0A` +
+      `${encodeURIComponent(parentesco)}: ${encodeURIComponent(padre)}%0A` +
+      `WhatsApp padre: ${encodeURIComponent(wsp)}%0A` +
+      `Hijo/a: ${encodeURIComponent(sexo)}, ${encodeURIComponent(edad)} años (${encodeURIComponent(categoria)})%0A` +
+      `Actividad: ${encodeURIComponent(clase)}%0A` +
+      `Turno: ${encodeURIComponent(turno)}%0A` +
+      `Sede: ${encodeURIComponent(sede)}%0A` +
+      `Sin nombre del menor por privacidad - tomar datos en entrevista`;
+  } else { alert("Elegí quién se inscribe"); return; }
+  window.open(`https://wa.me/${numero}?text=${texto}`, "_blank");
+  alert("¡Gracias! Te va a llegar el WhatsApp a Aldana para la entrevista.");
+});
+</script>
+</main>
 
-        <!-- El código que necesitas -->
-        <a href="https://www.instagram.com/ferelweb" target="_blank" class="enlace-instagram">
-            <img src="../img/logo.png" alt="Logo de Instagram">
-        </a>
-        <!-- Fin del código que necesitas -->
+<section id="contact-info">
+<div class="box bg-primary"><i class="fa-solid fa-house-chimney-user fa-3x"></i><h3>Sedes</h3><p>San Fernando - Hipólito Yrigoyen 1990<br>Virreyes - Cordero 128</p></div>
+<div class="box bg-primary"><i class="fa-solid fa-phone fa-3x"></i><h3>WhatsApp</h3><p>11 5010-8034</p></div>
+<div class="box bg-primary"><i class="fa-solid fa-envelope fa-3x"></i><h3>Instagram</h3><p>@estudioaldanafigueroa</p></div>
+</section>
 
-    </div>
-
-</footer>
-
+<footer id="main-footer"><p>Estudio de Danzas Aldana Figueroa © 2026 - Todos los derechos reservados</p></footer>
 </body>
 </html>

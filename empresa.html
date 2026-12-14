@@ -8,6 +8,15 @@
    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
    <link rel="stylesheet" href="css/barranav.css">
      <title>Estudio A Figueroa</title>
+     <!-- PARA QUE FUNCIONE COMO APP -->
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#e610cd">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Danzas Aldana">
+<link rel="apple-touch-icon" href="img/icon-192.png">
+
 </head>
 <body>
     <header>
@@ -68,5 +77,14 @@
     <p>Spa Zahara & copy:2025 todos los derechos reservados</p>
 </footer>
 
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('sw.js')
+      .then(() => console.log('SW ok'))
+      .catch(e => console.log('SW error', e));
+  });
+}
+</script>
 </body>
 </html>

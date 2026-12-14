@@ -485,7 +485,7 @@ form.btn{
 
 .form-group label {
     font-weight: bold;
-    color: #333;
+    color: #ceef0b;
     font-size: 1rem;
 }
 
@@ -528,4 +528,24 @@ form.btn{
     width: 100%;
     max-width: 300px;
     cursor: pointer;
+}
+
+/* Campo de categoría automática */
+#categoria-edad {
+  background-color: #f5f5f5;
+  color: #333;
+  font-weight: bold;
+  cursor: not-allowed;
+}
+
+/* Que el select de sexo se vea igual que los demás */
+#sexo, #edad {
+  padding: 12px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  width: 100%;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 1rem;
+  background-color: #fff;
+  box-sizing: border-box;
 }
