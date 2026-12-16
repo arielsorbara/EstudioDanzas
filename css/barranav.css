@@ -10,6 +10,7 @@
 body{
     font-family: 'Courier New', Courier, monospace;
     line-height: 1.7rem;
+    background-color: #fff5f8;
 }
 
 header{background-color:#bf087f}
@@ -141,7 +142,6 @@ border-radius: 4px;
     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
 }
 
-/* CORREGIDO: INSCRIPCIÓN compacta y grande */
 #showcase .showcase-content h2{
     font-family: 'Anton', sans-serif;
     font-size: clamp(2.6rem, 11vw, 4.5rem);
@@ -155,7 +155,6 @@ border-radius: 4px;
     color: white;
 }
 
-/* 2027 EN ROSA FUERTE */
 #showcase .showcase-content .anio-2027{
     font-family: 'Anton', sans-serif;
     color: #FF1493 !important;
@@ -169,7 +168,6 @@ border-radius: 4px;
     line-height: 1.5;
 }
 
-/* VIDEO DE FONDO */
 #showcase .showcase-video{
   position: absolute;
   top: 0; left: 0;
@@ -296,8 +294,6 @@ padding: 20px;
 }
 
 /* -ESTILOS PARA EMPRESA- */
-/*-- Sección ABOUT-INFO--*/
-
 #about-info{
 display: flex;
 justify-content: space-between;
@@ -455,7 +451,6 @@ form.btn{
     text-align: center;
 }
 
-/* SOLO LOGO + TITULO CENTRADO - UNICA DEFINICION */
 #navbar h1 a{
   display: flex;
   align-items: center;
@@ -481,8 +476,7 @@ form.btn{
   }
 }
 
-/* --- AGREGADO PARA EL FORMULARIO CON BASE DE DATOS --- */
-
+/* --- FORMULARIO --- */
 .form-group label {
     font-weight: bold;
     color: #ceef0b;
@@ -502,50 +496,121 @@ form.btn{
     box-sizing: border-box;
 }
 
+/* CORREGIDO: esta era la línea rota que cortaba todo el CSS de abajo */
 .form-group select {
     cursor: pointer;
     appearance: none;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='M2 4l4 4 4-4' fill='none' stroke='%23d30888' stroke-width='2'/%3E%3C/svg%3E");
-    background-repeat: no-repeat;
-    background-position: right 12px center;
 }
 
-.form-group input:focus,
-.form-group textarea:focus,
-.form-group select:focus {
-    outline: none;
-    border-color: #d30888;
-    box-shadow: 0 0 0 2px rgba(211, 8, 136, 0.2);
+/* --- ACTIVIDADES - CUBOS --- */
+.seccion-actividades{
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  text-align: center;
+}
+.seccion-actividades h1{
+  font-family: 'Anton', sans-serif;
+  font-size: 2.5rem;
+  color: #e610cd;
+}
+.seccion-actividades > p{
+  color: #666;
+  margin-bottom: 10px;
 }
 
-#contact-form .container {
-    background-color: #fff;
+.grilla-actividades {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  padding: 20px 0;
+  text-align: left;
 }
 
-/* Botón de enviar centrado */
-#form-contacto .btn {
-    align-self: center;
-    width: 100%;
-    max-width: 300px;
-    cursor: pointer;
+.cubo-actividad {
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
 }
 
-/* Campo de categoría automática */
-#categoria-edad {
-  background-color: #f5f5f5;
-  color: #333;
-  font-weight: bold;
-  cursor: not-allowed;
-}
-
-/* Que el select de sexo se vea igual que los demás */
-#sexo, #edad {
-  padding: 12px 10px;
-  border: 1px solid #ccc;
-  border-radius: 4px;
+.cubo-actividad img {
   width: 100%;
-  font-family: 'Courier New', Courier, monospace;
-  font-size: 1rem;
-  background-color: #fff;
-  box-sizing: border-box;
+  height: 280px;
+  object-fit: cover;
+  display: block;
+  background: #ffd6ea;
+}
+
+.cubo-texto { padding: 18px; text-align: center; }
+
+.categoria {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #e91e8c;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.cubo-texto h3 { margin: 8px 0; font-size: 20px; color: #333; line-height: 1.2; }
+.cubo-texto p { font-size: 14px; color: #666; }
+
+.btn-inscribite {
+  display: block;
+  margin-top: 14px;
+  background: #e91e8c;
+  color: #fff !important;
+  text-align: center;
+  padding: 12px;
+  border-radius: 30px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.btn-inscribite:hover{ background: #bf087f; }
+
+@media (max-width: 900px) {
+  .grilla-actividades { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+  .grilla-actividades { grid-template-columns: 1fr; }
+}
+
+/* agregado Ariel_15/12 */
+.cubo-actividad {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.cubo-texto {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+/* NOMBRE: reserva 2 renglones y centra el texto */
+.cubo-texto h3 {
+  min-height: 2.6em;
+  line-height: 1.3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+/* EDADES: reserva 2 renglones y centra el texto */
+.cubo-texto p:first-of-type {
+  min-height: 2.6em;
+  line-height: 1.3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+/* Botón siempre pegado abajo */
+.btn-inscribite {
+  margin-top: auto;
 }
